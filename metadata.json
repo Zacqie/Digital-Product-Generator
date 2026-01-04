@@ -1,0 +1,5 @@
+{
+  "name": "Digital Product Idea Generator",
+  "description": "An AI-powered application that helps users brainstorm and flesh out ideas for new digital products. Simply provide a concept, and the app will generate a detailed product plan including a name, tagline, core features, target audience, and monetization strategy.",
+  "requestFramePermissions": []
+}
